@@ -9,10 +9,10 @@ on:
 
 jobs:
   build-and-publish:
-    uses: statens-pensjonskasse/public-actions-library/.github/workflows/build-action-node.yaml@2542126131d52bcac3e8d08fea5e85fc3e84911a # v0.3.7
+    uses: statens-pensjonskasse/public-actions-library/.github/workflows/build-action-node.yaml@ae9cfd8dc70f3c622e5452c72d9071b53d614a10 # v0.3.11
     permissions:
       contents: write
       packages: write
     secrets: inherit
     with:
-      node-version: '24'
+      node-version: "24"
