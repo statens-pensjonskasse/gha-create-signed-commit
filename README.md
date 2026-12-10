@@ -21,13 +21,13 @@ Creates a signed commit using the GitHub API without pushing it, allowing batch 
 - uses: statens-pensjonskasse/gha-create-signed-commit@COMMIT_SHA # vX.X.X
   with:
     token: ${{ secrets.GITHUB_TOKEN }}
-    message: 'Update files'
+    message: "Update files"
 
 # Commit specific paths (files, folders, wildcards)
 - uses: statens-pensjonskasse/gha-create-signed-commit@COMMIT_SHA # vX.X.X
   with:
     token: ${{ secrets.GITHUB_TOKEN }}
-    message: 'Update config'
+    message: "Update config"
     paths: |
       config/
       README.md
@@ -37,31 +37,31 @@ Creates a signed commit using the GitHub API without pushing it, allowing batch 
 - uses: statens-pensjonskasse/gha-create-signed-commit@COMMIT_SHA # vX.X.X
   with:
     token: ${{ secrets.GITHUB_TOKEN }}
-    message: 'Update and push'
+    message: "Update and push"
     push: true
 
 # Create commit from specific parent
 - uses: statens-pensjonskasse/gha-create-signed-commit@COMMIT_SHA # vX.X.X
   with:
     token: ${{ secrets.GITHUB_TOKEN }}
-    message: 'Cherry-pick changes'
-    parent-commit: 'abc123def456'
+    message: "Cherry-pick changes"
+    parent-commit: "abc123def456"
 ```
 
 ## Inputs
 
-| Name | Required | Default | Description |
-| ------ | ---------- | ------- | ------------- |
-| `token` | Yes | | GitHub token with write permissions |
-| `message` | Yes | | Commit message |
-| `branch` | No | Current branch | Branch to commit to |
-| `paths` | No | All changes | Paths to commit (files, folders, wildcards; newline-separated) |
-| `repository` | No | Current repo | Repository in `owner/repo` format |
-| `working-directory` | No | `.` | Working directory |
-| `fail-on-no-changes` | No | `true` | Fail if no changes detected |
-| `fetch-commit` | No | `true` | Fetch the created commit locally |
-| `push` | No | `false` | Push the commit to the remote branch after creation |
-| `parent-commit` | No | Current branch HEAD | SHA of the parent commit (must be a valid 40-character Git SHA-1 hash) |
+| Name                 | Required | Default             | Description                                                            |
+| -------------------- | -------- | ------------------- | ---------------------------------------------------------------------- |
+| `token`              | Yes      |                     | GitHub token with write permissions                                    |
+| `message`            | Yes      |                     | Commit message                                                         |
+| `branch`             | No       | Current branch      | Branch to commit to                                                    |
+| `paths`              | No       | All changes         | Paths to commit (files, folders, wildcards; newline-separated)         |
+| `repository`         | No       | Current repo        | Repository in `owner/repo` format                                      |
+| `working-directory`  | No       | `.`                 | Working directory                                                      |
+| `fail-on-no-changes` | No       | `true`              | Fail if no changes detected                                            |
+| `fetch-commit`       | No       | `true`              | Fetch the created commit locally                                       |
+| `push`               | No       | `false`             | Push the commit to the remote branch after creation                    |
+| `parent-commit`      | No       | Current branch HEAD | SHA of the parent commit (must be a valid 40-character Git SHA-1 hash) |
 
 ## Outputs
 
@@ -79,7 +79,7 @@ Create multiple commits and push them together:
   with:
     token: ${{ secrets.GITHUB_TOKEN }}
     branch: main
-    message: 'chore: release version 1.0.0'
+    message: "chore: release version 1.0.0"
     paths: pom.xml
 
 - name: Create snapshot commit
@@ -88,7 +88,7 @@ Create multiple commits and push them together:
   with:
     token: ${{ secrets.GITHUB_TOKEN }}
     branch: main
-    message: 'chore: update to snapshot version'
+    message: "chore: update to snapshot version"
     paths: pom.xml
 
 - name: Push both commits

@@ -15,4 +15,4 @@ jobs:
       packages: write
     secrets: inherit
     with:
-      node-version: '24'
+      node-version: "24"

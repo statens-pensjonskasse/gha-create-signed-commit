@@ -1,10 +1,10 @@
 {
-    "$schema": "https://biomejs.dev/schemas/2.3.10/schema.json",
+    "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
     "extends": ["@statens-pensjonskasse/biome/config"],
     "linter": {
         "enabled": true,
         "rules": {
-            "recommended": true
+            "preset": "recommended"
         }
     },
     "formatter": {
@@ -30,5 +30,13 @@
             "attributePosition": "auto",
             "bracketSpacing": true
         }
-    }
+    },
+    "overrides": [
+        {
+            "includes": ["**/*.md"],
+            "formatter": {
+                "indentWidth": 2
+            }
+        }
+    ]
 }
