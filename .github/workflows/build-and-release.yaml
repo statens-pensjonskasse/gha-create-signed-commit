@@ -9,7 +9,7 @@ on:
 
 jobs:
   build-and-publish:
-    uses: statens-pensjonskasse/public-actions-library/.github/workflows/build-action-node.yaml@ae9cfd8dc70f3c622e5452c72d9071b53d614a10 # v0.3.11
+    uses: statens-pensjonskasse/public-actions-library/.github/workflows/build-action-node.yaml@9280de9aefe1508ce28e2320e653a58a1f2e0294 # v0.3.12
     permissions:
       contents: write
       packages: write
